@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Radiant Beauty Aesthetic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="top-info">
+                        <span><i class="fas fa-phone"></i> +1-555-BEAUTY</span>
+                        <span><i class="fas fa-map-marker-alt"></i> 456 Wellness Avenue, Beauty City</span>
+                        <span><i class="fas fa-clock"></i> Mon to Sat 9:00am to 8:00pm</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-spa"></i> RADIANT BEAUTY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">SERVICES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">TEAM</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">PRICING</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">NEWS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+                </ul>
+                <button class="btn btn-appointment ms-3" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+                    BOOK NOW
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Our Services</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active">Services</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Services Filter -->
+    <section class="services-filter-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle">OUR TREATMENTS</span>
+                <h2 class="section-title">Comprehensive Aesthetic Solutions</h2>
+                <p class="lead">Choose from our wide range of advanced aesthetic treatments</p>
+            </div>
+            <div class="filter-buttons text-center mb-5">
+                <button class="filter-btn active" data-filter="all">All Services</button>
+                <button class="filter-btn" data-filter="facial">Facial</button>
+                <button class="filter-btn" data-filter="body">Body</button>
+                <button class="filter-btn" data-filter="laser">Laser</button>
+                <button class="filter-btn" data-filter="antiaging">Anti-Aging</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-grid-section">
+        <div class="container">
+            <div class="row" id="servicesGrid">
+                <!-- Facial Services -->
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="facial">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600" alt="Mini Facelift">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Facial Procedures</span>
+                            <h3>Mini Facelift</h3>
+                            <p>Non-surgical facial rejuvenation treatment that lifts and tightens skin for a youthful appearance.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 60 mins</span>
+                                <span class="service-price">From $159.50</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="facial">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600" alt="Chemical Peel">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Facial Procedures</span>
+                            <h3>Chemical Peel</h3>
+                            <p>Deep exfoliation treatment that removes dead skin cells and reveals fresh, glowing skin underneath.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 60 mins</span>
+                                <span class="service-price">From $149.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="facial">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=600" alt="Microdermabrasion">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Facial Procedures</span>
+                            <h3>Microdermabrasion</h3>
+                            <p>Gentle skin resurfacing treatment that improves texture and promotes collagen production.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 50 mins</span>
+                                <span class="service-price">From $120.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Body Services -->
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="body">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600" alt="Body Contouring">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Body Procedures</span>
+                            <h3>Body Contouring</h3>
+                            <p>Advanced body sculpting procedure that eliminates stubborn fat and shapes your figure.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 90 mins</span>
+                                <span class="service-price">From $299.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="body">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600" alt="Body Lift">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Body Procedures</span>
+                            <h3>Body Lift Treatment</h3>
+                            <p>Comprehensive treatment that tightens and lifts sagging skin for a more toned appearance.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 120 mins</span>
+                                <span class="service-price">From $399.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Laser Services -->
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="laser">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1560750133-f0c3d3801c27?w=600" alt="Laser Hair Removal">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Laser Therapy</span>
+                            <h3>Laser Hair Removal</h3>
+                            <p>Permanent hair reduction using advanced laser technology for smooth, hair-free skin.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 45 mins</span>
+                                <span class="service-price">From $125.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="laser">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600" alt="Laser Skin Resurfacing">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Laser Therapy</span>
+                            <h3>Laser Skin Resurfacing</h3>
+                            <p>Advanced laser treatment that improves skin texture, tone, and reduces imperfections.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 60 mins</span>
+                                <span class="service-price">From $299.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anti-Aging Services -->
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="antiaging">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=600" alt="Botox">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Anti-Aging</span>
+                            <h3>Botox Injection</h3>
+                            <p>FDA-approved wrinkle reduction treatment that smooths fine lines and prevents new ones.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 30 mins</span>
+                                <span class="service-price">From $350.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="antiaging">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600" alt="Dermal Fillers">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Anti-Aging</span>
+                            <h3>Dermal Fillers</h3>
+                            <p>Volume restoration and facial contouring using premium hyaluronic acid fillers.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 45 mins</span>
+                                <span class="service-price">From $450.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 service-item" data-category="antiaging">
+                    <div class="service-detail-card">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Anti-Aging Treatment">
+                            <div class="service-overlay">
+                                <a href="#" class="btn btn-outline-custom">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <span class="service-category">Anti-Aging</span>
+                            <h3>Anti-Aging Facial</h3>
+                            <p>Comprehensive facial treatment targeting multiple signs of aging for radiant, youthful skin.</p>
+                            <div class="service-meta">
+                                <span><i class="fas fa-clock"></i> 75 mins</span>
+                                <span class="service-price">From $199.00</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">HOW IT WORKS</span>
+                <h2 class="section-title">Your Treatment Journey</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-card">
+                        <div class="process-number">01</div>
+                        <h4>Consultation</h4>
+                        <p>Meet with our specialist to discuss your goals and create a personalized treatment plan.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-card">
+                        <div class="process-number">02</div>
+                        <h4>Treatment Plan</h4>
+                        <p>Receive a customized treatment plan tailored to your specific needs and objectives.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-card">
+                        <div class="process-number">03</div>
+                        <h4>Treatment</h4>
+                        <p>Experience comfortable, professional care with state-of-the-art technology.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="process-card">
+                        <div class="process-number">04</div>
+                        <h4>Aftercare</h4>
+                        <p>Receive comprehensive follow-up care and support to ensure optimal results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-logo"><i class="fas fa-spa"></i> RADIANT BEAUTY</h3>
+                    <p>Your trusted partner in aesthetic excellence. We provide premium beauty and wellness treatments with cutting-edge technology.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Facial Fillers</a></li>
+                        <li><a href="#">Body Lifts</a></li>
+                        <li><a href="#">Laser Treatment</a></li>
+                        <li><a href="#">Anti-Aging</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 456 Wellness Avenue, Beauty City</li>
+                        <li><i class="fas fa-phone"></i> +1-555-BEAUTY</li>
+                        <li><i class="fas fa-envelope"></i> info@radiantbeauty.com</li>
+                    </ul>
+                    <div class="newsletter">
+                        <form action="php/process_newsletter.php" method="POST">
+                            <input type="email" name="email" placeholder="Enter your email" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Radiant Beauty Aesthetic. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Appointment Modal -->
+    <div class="modal fade" id="appointmentModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Book an Appointment</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="appointmentForm" action="php/process_appointment.php" method="POST">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label>Full Name *</label>
+                                <input type="text" name="full_name" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Email Address *</label>
+                                <input type="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Phone Number *</label>
+                                <input type="tel" name="phone" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Preferred Date *</label>
+                                <input type="date" name="preferred_date" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Preferred Time *</label>
+                                <select name="preferred_time" class="form-control" required>
+                                    <option value="">Select time slot</option>
+                                    <option>9:00 AM - 10:00 AM</option>
+                                    <option>10:00 AM - 11:00 AM</option>
+                                    <option>11:00 AM - 12:00 PM</option>
+                                    <option>2:00 PM - 3:00 PM</option>
+                                    <option>3:00 PM - 4:00 PM</option>
+                                    <option>4:00 PM - 5:00 PM</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Service *</label>
+                                <select name="service" class="form-control" required>
+                                    <option value="">Select service</option>
+                                    <option>Facial Treatment</option>
+                                    <option>Body Contouring</option>
+                                    <option>Laser Therapy</option>
+                                    <option>Anti-Aging</option>
+                                    <option>Consultation</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label>Additional Notes</label>
+                                <textarea name="additional_notes" class="form-control" rows="3"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary-custom w-100">BOOK APPOINTMENT</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        // Service Filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const serviceItems = document.querySelectorAll('.service-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+
+                const filterValue = button.getAttribute('data-filter');
+
+                serviceItems.forEach(item => {
+                    if (filterValue === 'all') {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        if (item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 10);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    }
+                });
+            });
+        });
+
+        // Add transition to service items
+        serviceItems.forEach(item => {
+            item.style.transition = 'opacity 0.3s, transform 0.3s';
+        });
+    </script>
+</body>
+</html>
