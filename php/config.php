@@ -17,9 +17,9 @@ define('DB_CHARSET', 'utf8mb4');
 
 // Site Configuration
 define('SITE_NAME', 'Radiant Beauty Aesthetic');
-define('SITE_URL', 'http://localhost/radiant-beauty'); // Change to your URL
-define('SITE_EMAIL', 'info@radiantbeauty.com');
-define('ADMIN_EMAIL', 'admin@radiantbeauty.com');
+define('SITE_URL', 'https://radiant-beauty-aesthetic-pjm1k76cp-bholes-projects-cec516d2.vercel.app'); // Change to your URL
+define('SITE_EMAIL', 'dusaradineth2004125@gmail.com');
+define('ADMIN_EMAIL', 'dusaradineth2004125@gmail.com');
 
 // Paths
 define('BASE_PATH', __DIR__);
@@ -27,18 +27,18 @@ define('UPLOAD_PATH', BASE_PATH . '/uploads');
 define('ASSETS_URL', SITE_URL . '/assets');
 
 // Security
-define('SECURE_KEY', 'your-secure-random-key-here'); // Generate a secure key
+define('SECURE_KEY', 'ygijsdhgoiujewsdhgioedpiijkligherhgipjerhgoigio'); // Generate a secure key
 define('SESSION_LIFETIME', 3600); // 1 hour
 
 // Email Configuration (for contact forms)
 define('SMTP_HOST', 'smtp.gmail.com');
 define('SMTP_PORT', 587);
-define('SMTP_USER', 'your-email@gmail.com');
-define('SMTP_PASS', 'your-app-password');
+define('SMTP_USER', 'dusaradineth2004125@gmail.com');
+define('SMTP_PASS', 'sqgw mukm bvlh kecg'); // Use app password for Gmail
 define('SMTP_ENCRYPTION', 'tls');
 
 // Timezone
-date_default_timezone_set('America/New_York');
+date_default_timezone_set('Asia/Colombo');
 
 // Database Connection Class
 class Database {
